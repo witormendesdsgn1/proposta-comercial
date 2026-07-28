@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<template id="__bundler_thumbnail">
+<svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg"><rect width="100" height="100" fill="#060606"/><circle cx="50" cy="42" r="20" fill="none" stroke="#fff" stroke-width="1.5" opacity="0.5"/><circle cx="50" cy="42" r="4" fill="#fff"/><text x="50" y="80" font-family="sans-serif" font-size="14" font-weight="700" letter-spacing="3" fill="#fff" text-anchor="middle">LUMUS</text></svg>
+</template>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  * { box-sizing: border-box; -webkit-font-smoothing: antialiased; }
+  html, body { margin: 0; padding: 0; background: #060606; }
+  a { color: inherit; text-decoration: none; }
+  a:hover { color: inherit; }
+  ::selection { background: #fff; color: #060606; }
+  h1, h2, h3, p { overflow-wrap: break-word; }
+  [data-reveal] { opacity: 0; transform: translateY(26px); transition: opacity 0.9s cubic-bezier(.2,.7,.2,1), transform 0.9s cubic-bezier(.2,.7,.2,1); will-change: opacity, transform; }
+  [data-reveal].in { opacity: 1; transform: none; }
+  @keyframes lumusSpin { to { transform: rotate(360deg); } }
+</style>
+</helmet>
+<div ref="{{ rootRef }}" style="min-height: 100vh; background: #060606; display: flex; justify-content: center; font-family: 'Inter', sans-serif;">
+  <div style="width: 390px; max-width: 100%; background: #060606; color: rgba(255,255,255,0.92); position: relative; overflow: hidden;">
+
+    <canvas ref="{{ canvasRef }}" style="position: fixed; top: 0; left: 50%; transform: translateX(-50%); width: 390px; height: 100vh; z-index: 0; pointer-events: none;"></canvas>
+
+    <div style="position: relative; z-index: 1;">
+
+    <!-- 01 HERO -->
+    <section style="padding: 92px 24px 92px; text-align: center; display: flex; flex-direction: column; align-items: center;">
+      <img data-reveal src="assets/isotipo.png" alt="Isotipo LUMUS" style="width: 84px; height: 84px; margin-bottom: 56px; animation: lumusSpin 30s linear infinite;">
+      <div data-reveal style="display: flex; flex-direction: column; align-items: center; gap: 12px; margin-bottom: 32px;">
+        <span style="font-size: 10px; text-transform: uppercase; letter-spacing: 0.34em; color: rgba(255,255,255,0.5);">Proposta Comercial para</span>
+        <span style="font-family: 'Syne', sans-serif; font-weight: 500; font-size: 16px; letter-spacing: 0.02em; color: #fff; border: 1px solid rgba(255,255,255,0.2); border-radius: 100px; padding: 9px 20px;">{{ clientName }}</span>
+      </div>
+      <h1 data-reveal style="font-family: 'Syne', sans-serif; font-weight: 500; font-size: 34px; line-height: 1.1; letter-spacing: 0.01em; text-transform: uppercase; color: #fff; margin: 0 0 30px; text-wrap: balance;">Gestão de<br>Redes Sociais</h1>
+      <p data-reveal style="font-size: 16px; line-height: 1.75; color: rgba(255,255,255,0.55); margin: 0; max-width: 306px; text-wrap: pretty;">A gente cuida da presença da sua marca do planejamento à publicação.</p>
+      <p data-reveal style="font-size: 16px; line-height: 1.75; color: rgba(255,255,255,0.55); margin: 18px 0 0; max-width: 306px; text-wrap: pretty;">Estratégia, conteúdo e constância no mesmo lugar.</p>
+      <div data-reveal style="margin-top: 48px; font-size: 11px; text-transform: uppercase; letter-spacing: 0.24em; color: rgba(255,255,255,0.4); border: 1px solid rgba(255,255,255,0.14); border-radius: 100px; padding: 9px 18px;">Proposta válida por 30 dias</div>
+    </section>
+
+    <div style="height: 1px; background: rgba(255,255,255,0.08); margin: 0 24px;"></div>
+
+    <!-- 02 PONTO DE PARTIDA -->
+    <section style="padding: 92px 24px;">
+      <div data-reveal style="font-family: 'Syne', sans-serif; font-weight: 500; font-size: 13px; letter-spacing: 0.18em; color: rgba(255,255,255,0.45); margin-bottom: 30px;">01</div>
+      <h2 data-reveal style="font-family: 'Syne', sans-serif; font-weight: 500; font-size: 26px; line-height: 1.18; text-transform: uppercase; color: #fff; margin: 0 0 30px; text-wrap: balance;">O problema nunca foi postar.</h2>
+      <p data-reveal style="font-size: 16px; line-height: 1.75; color: rgba(255,255,255,0.55); margin: 0 0 24px; text-wrap: pretty;">A maioria das marcas já posta. O que falta é direção: saber o que falar, para quem, em que ordem e com que frequência.</p>
+      <p data-reveal style="font-size: 16px; line-height: 1.75; color: rgba(255,255,255,0.55); margin: 0; text-wrap: pretty;">Sem isso, o perfil vira um mural de avisos. Com isso, vira um canal de vendas.</p>
+    </section>
+
+    <div style="height: 1px; background: rgba(255,255,255,0.08); margin: 0 24px;"></div>
+
+    <!-- 03 O QUE ESTÁ INCLUSO -->
+    <section style="padding: 92px 24px;">
+      <div data-reveal style="font-family: 'Syne', sans-serif; font-weight: 500; font-size: 13px; letter-spacing: 0.18em; color: rgba(255,255,255,0.45); margin-bottom: 30px;">02</div>
+      <h2 data-reveal style="font-family: 'Syne', sans-serif; font-weight: 500; font-size: 26px; line-height: 1.18; text-transform: uppercase; color: #fff; margin: 0 0 48px; text-wrap: balance;">Tudo o que entra no mês</h2>
+      <div style="display: flex; flex-direction: column; gap: 40px;">
+        <sc-for list="{{ incluso }}" as="item" hint-placeholder-count="6">
+          <div data-reveal style="display: flex; flex-direction: column; gap: 10px;">
+            <div style="display: flex; align-items: baseline; gap: 12px;">
+              <span style="font-family: 'Syne', sans-serif; font-weight: 500; font-size: 13px; color: rgba(255,255,255,0.35); flex-shrink: 0;">{{ item.n }}</span>
+              <h3 style="font-family: 'Syne', sans-serif; font-weight: 500; font-size: 18px; letter-spacing: 0.01em; color: #fff; margin: 0;">{{ item.title }}</h3>
+            </div>
+            <p style="font-size: 15px; line-height: 1.7; color: rgba(255,255,255,0.55); margin: 0; padding-left: 25px; text-wrap: pretty;">{{ item.body }}</p>
+          </div>
+        </sc-for>
+      </div>
+    </section>
+
+    <div style="height: 1px; background: rgba(255,255,255,0.08); margin: 0 24px;"></div>
+
+    <!-- 04 DIFERENCIAIS -->
+    <section style="padding: 92px 24px;">
+      <div data-reveal style="font-family: 'Syne', sans-serif; font-weight: 500; font-size: 13px; letter-spacing: 0.18em; color: rgba(255,255,255,0.45); margin-bottom: 30px;">03</div>
+      <h2 data-reveal style="font-family: 'Syne', sans-serif; font-weight: 500; font-size: 26px; line-height: 1.18; text-transform: uppercase; color: #fff; margin: 0 0 44px; text-wrap: balance;">Por que a LUMUS</h2>
+      <div style="display: flex; flex-direction: column; gap: 0;">
+        <sc-for list="{{ diferenciais }}" as="item" hint-placeholder-count="5">
+          <div data-reveal style="padding: 26px 0; border-top: 1px solid rgba(255,255,255,0.08);">
+            <h3 style="font-family: 'Syne', sans-serif; font-weight: 500; font-size: 17px; color: #fff; margin: 0 0 12px;">{{ item.title }}</h3>
+            <p style="font-size: 15px; line-height: 1.7; color: rgba(255,255,255,0.55); margin: 0; text-wrap: pretty;">{{ item.body }}</p>
+          </div>
+        </sc-for>
+      </div>
+    </section>
+
+    <div style="height: 1px; background: rgba(255,255,255,0.08); margin: 0 24px;"></div>
+
+    <!-- 05 COMO FUNCIONA -->
+    <section style="padding: 92px 24px;">
+      <div data-reveal style="font-family: 'Syne', sans-serif; font-weight: 500; font-size: 13px; letter-spacing: 0.18em; color: rgba(255,255,255,0.45); margin-bottom: 30px;">04</div>
+      <h2 data-reveal style="font-family: 'Syne', sans-serif; font-weight: 500; font-size: 26px; line-height: 1.18; text-transform: uppercase; color: #fff; margin: 0 0 48px; text-wrap: balance;">Do sim ao primeiro post em 4 etapas</h2>
+      <div style="display: flex; flex-direction: column;">
+        <sc-for list="{{ semanas }}" as="item" hint-placeholder-count="4">
+          <div data-reveal style="display: flex; gap: 20px; padding-bottom: 34px; position: relative;">
+            <div style="flex-shrink: 0; display: flex; flex-direction: column; align-items: center;">
+              <div style="width: 10px; height: 10px; border-radius: 50%; background: rgba(255,255,255,0.85); margin-top: 6px;"></div>
+              <div style="width: 1px; flex: 1; background: rgba(255,255,255,0.12); margin-top: 6px;"></div>
+            </div>
+            <div>
+              <div style="font-size: 11px; text-transform: uppercase; letter-spacing: 0.2em; color: rgba(255,255,255,0.4); margin-bottom: 10px;">{{ item.label }}</div>
+              <p style="font-size: 15px; line-height: 1.7; color: rgba(255,255,255,0.75); margin: 0; text-wrap: pretty;">{{ item.body }}</p>
+            </div>
+          </div>
+        </sc-for>
+      </div>
+    </section>
+
+    <div style="height: 1px; background: rgba(255,255,255,0.08); margin: 0 24px;"></div>
+
+    <!-- 06 PROVA SOCIAL -->
+    <section style="padding: 92px 24px;">
+      <div data-reveal style="font-family: 'Syne', sans-serif; font-weight: 500; font-size: 13px; letter-spacing: 0.18em; color: rgba(255,255,255,0.45); margin-bottom: 30px;">05</div>
+      <h2 data-reveal style="font-family: 'Syne', sans-serif; font-weight: 500; font-size: 26px; line-height: 1.18; text-transform: uppercase; color: #fff; margin: 0 0 44px; text-wrap: balance;">Marcas que confiam na LUMUS</h2>
+      <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-bottom: 52px;">
+        <div data-reveal style="height: 96px; border-radius: 12px; border: 1px solid rgba(255,255,255,0.08); background: rgba(255,255,255,0.03); overflow: hidden; display: flex; align-items: center; justify-content: center; opacity: 0.72; transition: opacity 0.3s, border-color 0.3s;" style-hover="opacity: 1; border-color: rgba(255,255,255,0.35);">
+          <img src="assets/cliente-potter.jpg" alt="Potter do iPhone" style="width: 100%; height: 100%; object-fit: cover; display: block;">
+        </div>
+        <div data-reveal style="height: 96px; border-radius: 12px; border: 1px solid rgba(255,255,255,0.08); background: rgba(255,255,255,0.03); overflow: hidden; display: flex; align-items: center; justify-content: center; opacity: 0.72; transition: opacity 0.3s, border-color 0.3s;" style-hover="opacity: 1; border-color: rgba(255,255,255,0.35);">
+          <img src="assets/cliente-tech.png" alt="Tech Phone" style="width: 100%; height: 100%; object-fit: cover; display: block;">
+        </div>
+        <div data-reveal style="height: 96px; border-radius: 12px; border: 1px solid rgba(255,255,255,0.08); background: rgba(255,255,255,0.03); overflow: hidden; display: flex; align-items: center; justify-content: center; opacity: 0.72; transition: opacity 0.3s, border-color 0.3s;" style-hover="opacity: 1; border-color: rgba(255,255,255,0.35);">
+          <img src="assets/cliente-boteco.jpg" alt="Boteco das Marias" style="width: 100%; height: 100%; object-fit: cover; display: block;">
+        </div>
+        <div data-reveal style="height: 96px; border-radius: 12px; border: 1px solid rgba(255,255,255,0.08); background: rgba(255,255,255,0.03); overflow: hidden; display: flex; align-items: center; justify-content: center; opacity: 0.72; transition: opacity 0.3s, border-color 0.3s;" style-hover="opacity: 1; border-color: rgba(255,255,255,0.35);">
+          <img src="assets/cliente-hub.png" alt="iPhone Hub" style="max-width: 58%; max-height: 46%; object-fit: contain; display: block;">
+        </div>
+      </div>
+      <div data-reveal style="border-left: 1px solid rgba(255,255,255,0.22); padding-left: 20px;">
+        <p style="font-family: 'Syne', sans-serif; font-weight: 600; font-size: 19px; line-height: 1.5; color: #fff; margin: 0 0 18px; text-wrap: pretty;">"A LUMUS foi incrível! Eles entenderam exatamente o que eu queria e fizeram tudo com muito carinho. Amei o resultado!"</p>
+        <div style="font-size: 13px; color: rgba(255,255,255,0.5);">Talitha J. Santos · Proprietária da Potter do iPhone</div>
+      </div>
+    </section>
+
+    <div style="height: 1px; background: rgba(255,255,255,0.08); margin: 0 24px;"></div>
+
+    <!-- 07 INVESTIMENTO -->
+    <section ref="{{ investRef }}" style="padding: 96px 24px;">
+      <div data-reveal style="font-family: 'Syne', sans-serif; font-weight: 500; font-size: 13px; letter-spacing: 0.18em; color: rgba(255,255,255,0.45); margin-bottom: 30px;">06</div>
+      <h2 data-reveal style="font-family: 'Syne', sans-serif; font-weight: 500; font-size: 26px; line-height: 1.18; text-transform: uppercase; color: #fff; margin: 0 0 48px; text-wrap: balance;">Investimento</h2>
+      <div data-reveal style="font-size: 11px; text-transform: uppercase; letter-spacing: 0.24em; color: rgba(255,255,255,0.45); margin-bottom: 22px;">Gestão de Redes Sociais</div>
+      <div data-reveal style="display: flex; align-items: flex-start; gap: 6px; margin-bottom: 8px;">
+        <span style="font-family: 'Syne', sans-serif; font-weight: 500; font-size: 20px; color: rgba(255,255,255,0.5); margin-top: 12px;">R$</span>
+        <span style="font-family: 'Syne', sans-serif; font-weight: 500; font-size: 60px; line-height: 1; color: #fff; letter-spacing: -0.01em;" ref="{{ priceRef }}">{{ priceDisplay }}</span>
+      </div>
+      <div data-reveal style="font-size: 15px; color: rgba(255,255,255,0.55); margin-bottom: 44px;">por mês</div>
+      <div style="display: flex; flex-direction: column; gap: 0;">
+        <sc-for list="{{ condicoes }}" as="c" hint-placeholder-count="4">
+          <div data-reveal style="padding: 18px 0; border-top: 1px solid rgba(255,255,255,0.08); font-size: 15px; line-height: 1.6; color: rgba(255,255,255,0.75); text-wrap: pretty;">{{ c }}</div>
+        </sc-for>
+      </div>
+    </section>
+
+    <div style="height: 1px; background: rgba(255,255,255,0.08); margin: 0 24px;"></div>
+
+    <!-- 08 O QUE NÃO ESTÁ INCLUSO -->
+    <section style="padding: 92px 24px;">
+      <div data-reveal style="font-family: 'Syne', sans-serif; font-weight: 500; font-size: 13px; letter-spacing: 0.18em; color: rgba(255,255,255,0.45); margin-bottom: 30px;">07</div>
+      <h2 data-reveal style="font-family: 'Syne', sans-serif; font-weight: 500; font-size: 26px; line-height: 1.18; text-transform: uppercase; color: #fff; margin: 0 0 44px; text-wrap: balance;">Para não haver surpresa</h2>
+      <div style="display: flex; flex-direction: column; gap: 24px; margin-bottom: 36px;">
+        <sc-for list="{{ naoIncluso }}" as="item" hint-placeholder-count="3">
+          <div data-reveal style="display: flex; gap: 14px; align-items: flex-start;">
+            <span style="color: rgba(255,255,255,0.3); font-size: 18px; line-height: 1.5; flex-shrink: 0;">·</span>
+            <p style="font-size: 15px; line-height: 1.65; color: rgba(255,255,255,0.6); margin: 0; text-wrap: pretty;">{{ item }}</p>
+          </div>
+        </sc-for>
+      </div>
+      <p data-reveal style="font-size: 15px; line-height: 1.7; color: rgba(255,255,255,0.85); margin: 0; text-wrap: pretty;">Qualquer um desses itens pode ser somado ao plano. É só pedir.</p>
+    </section>
+
+    <div style="height: 1px; background: rgba(255,255,255,0.08); margin: 0 24px;"></div>
+
+    <!-- 09 CHAMADA FINAL -->
+    <section style="padding: 104px 24px 100px; text-align: center;">
+      <div data-reveal style="font-family: 'Syne', sans-serif; font-weight: 500; font-size: 13px; letter-spacing: 0.18em; color: rgba(255,255,255,0.45); margin-bottom: 30px;">08</div>
+      <h2 data-reveal style="font-family: 'Syne', sans-serif; font-weight: 500; font-size: 30px; line-height: 1.14; text-transform: uppercase; color: #fff; margin: 0 0 30px; text-wrap: balance;">O próximo passo é seu</h2>
+      <p data-reveal style="font-size: 16px; line-height: 1.75; color: rgba(255,255,255,0.55); margin: 0 0 48px; text-wrap: pretty;">Responder essa proposta é o único trabalho que sobra pra você. A gente cuida do resto.</p>
+      <a data-reveal href="https://wa.me/5583988724179" target="_blank" rel="noopener" style="display: flex; align-items: center; justify-content: center; height: 56px; border-radius: 8px; background: #fff; color: #060606; font-family: 'Syne', sans-serif; font-weight: 500; font-size: 16px; letter-spacing: 0.01em; margin-bottom: 14px; transition: filter 0.2s;" style-hover="filter: brightness(1.08);">Quero começar →</a>
+      <a data-reveal href="https://wa.me/5583988724179?text=Tenho%20uma%20d%C3%BAvida%20sobre%20a%20proposta" target="_blank" rel="noopener" style="display: flex; align-items: center; justify-content: center; height: 56px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.2); color: rgba(255,255,255,0.85); font-family: 'Syne', sans-serif; font-weight: 600; font-size: 16px; transition: border-color 0.2s;" style-hover="border-color: rgba(255,255,255,0.5);">Tenho uma dúvida</a>
+    </section>
+
+    <!-- 10 RODAPÉ -->
+    <footer style="padding: 60px 24px 128px; border-top: 1px solid rgba(255,255,255,0.08); text-align: center; display: flex; flex-direction: column; align-items: center;">
+      <img data-reveal src="assets/isotipo.png" alt="Isotipo LUMUS" style="width: 44px; height: 44px; margin-bottom: 24px;">
+      <p data-reveal style="font-family: 'Syne', sans-serif; font-weight: 600; font-size: 15px; color: rgba(255,255,255,0.7); margin: 0 0 36px; font-style: italic;">A luz por trás das grandes marcas.</p>
+      <div data-reveal style="display: flex; flex-direction: column; align-items: center; gap: 22px;">
+        <div style="display: flex; gap: 14px;">
+          <a href="https://instagram.com/lumuskt" target="_blank" rel="noopener" aria-label="Instagram" style="display: flex; align-items: center; justify-content: center; width: 46px; height: 46px; border-radius: 50%; border: 1px solid rgba(255,255,255,0.16); color: #fff; transition: border-color 0.2s, background 0.2s;" style-hover="border-color: rgba(255,255,255,0.55); background: rgba(255,255,255,0.06);">
+            <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17" cy="7" r="1.1" fill="currentColor" stroke="none"></circle></svg>
+          </a>
+          <a href="https://wa.me/5583988724179" target="_blank" rel="noopener" aria-label="WhatsApp" style="display: flex; align-items: center; justify-content: center; width: 46px; height: 46px; border-radius: 50%; border: 1px solid rgba(255,255,255,0.16); color: #fff; transition: border-color 0.2s, background 0.2s;" style-hover="border-color: rgba(255,255,255,0.55); background: rgba(255,255,255,0.06);">
+            <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><path d="M4.5 19.5l1.2-3.6a7.2 7.2 0 1 1 2.4 2.4z"></path><path d="M9 9.2c.2 1.8 1.3 3.2 2.9 4.1.9.5 1.4.2 1.9-.4.3-.4.3-.7.1-1l-.9-.9c-.3-.3-.6-.2-.9 0l-.4.3c-.9-.5-1.5-1.1-1.9-2l.3-.4c.2-.3.2-.6 0-.9l-.8-.9c-.3-.3-.7-.3-1-.1-.4.3-.6.7-.4 1.2z" fill="currentColor" stroke="none"></path></svg>
+          </a>
+          <a href="mailto:contatoaglumus@gmail.com" aria-label="E-mail" style="display: flex; align-items: center; justify-content: center; width: 46px; height: 46px; border-radius: 50%; border: 1px solid rgba(255,255,255,0.16); color: #fff; transition: border-color 0.2s, background 0.2s;" style-hover="border-color: rgba(255,255,255,0.55); background: rgba(255,255,255,0.06);">
+            <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"></rect><path d="M3.5 6.5l8.5 6 8.5-6"></path></svg>
+          </a>
+        </div>
+        <div style="display: flex; flex-direction: column; gap: 5px; text-align: center; font-size: 12px; line-height: 1.7; color: rgba(255,255,255,0.45);">
+          <span>@lumuskt</span>
+          <span>(83) 98872-4179</span>
+          <span>contatoaglumus@gmail.com</span>
+        </div>
+        <div style="font-size: 12px; color: rgba(255,255,255,0.38); margin-top: 4px;">Valores válidos por 30 dias.</div>
+      </div>
+    </footer>
+
+    </div><!-- /content -->
+
+    <!-- STICKY CTA -->
+    <div ref="{{ ctaRef }}" style="{{ ctaWrapStyle }}">
+      <div style="width: 390px; max-width: 100%; padding: 12px 24px 16px; background: linear-gradient(to top, #060606 68%, rgba(6,6,6,0)); pointer-events: auto;">
+        <a href="https://wa.me/5583988724179" target="_blank" rel="noopener" style="display: flex; align-items: center; justify-content: center; height: 56px; border-radius: 8px; background: #fff; color: #060606; font-family: 'Syne', sans-serif; font-weight: 500; font-size: 16px; letter-spacing: 0.01em; box-shadow: 0 8px 24px rgba(0,0,0,0.5);">Quero começar →</a>
+      </div>
+    </div>
+
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{&quot;$preview&quot;: {&quot;width&quot;: 390, &quot;height&quot;: 844}, &quot;clientName&quot;: {&quot;editor&quot;: &quot;text&quot;, &quot;default&quot;: &quot;Escola Hélio Martinho&quot;, &quot;tsType&quot;: &quot;string&quot;, &quot;section&quot;: &quot;Proposta&quot;}, &quot;price&quot;: {&quot;editor&quot;: &quot;text&quot;, &quot;default&quot;: &quot;2.297&quot;, &quot;tsType&quot;: &quot;string&quot;, &quot;section&quot;: &quot;Proposta&quot;}}">
+class Component extends DCLogic {
+  constructor(props) {
+    super(props);
+    this.rootRef = React.createRef();
+    this.canvasRef = React.createRef();
+    this.investRef = React.createRef();
+    this.ctaRef = React.createRef();
+    this.priceRef = React.createRef();
+    this.onScroll = this.onScroll.bind(this);
+    this.priceDone = false;
+    this.ctaShown = false;
+  }
+
+  componentDidMount() {
+    this.priceTarget = parseInt(String(this.props.price ?? '2.297').replace(/\D/g, ''), 10) || 0;
+    window.addEventListener('scroll', this.onScroll, { passive: true });
+    this.onScroll();
+    this.setupReveal();
+    this.setupParticles();
+    this.setupPriceCountup();
+  }
+  componentWillUnmount() {
+    window.removeEventListener('scroll', this.onScroll);
+    if (this.raf) cancelAnimationFrame(this.raf);
+    if (this.ro) this.ro.disconnect();
+    if (this.io) this.io.disconnect();
+    if (this.priceIo) this.priceIo.disconnect();
+    window.removeEventListener('resize', this.onResize);
+  }
+
+  onScroll() {
+    const node = this.investRef.current;
+    const cta = this.ctaRef.current;
+    if (!node || !cta) return;
+    const rect = node.getBoundingClientRect();
+    const show = rect.top < window.innerHeight * 0.75;
+    if (show !== this.ctaShown) {
+      this.ctaShown = show;
+      cta.style.opacity = show ? '1' : '0';
+      cta.style.transform = show ? 'translateY(0)' : 'translateY(120%)';
+    }
+    this.revealVisible();
+  }
+
+  revealVisible() {
+    const root = this.rootRef.current;
+    if (!root) return;
+    const h = window.innerHeight * 0.9;
+    root.querySelectorAll('[data-reveal]:not(.in)').forEach((el) => {
+      if (el.getBoundingClientRect().top < h) el.classList.add('in');
+    });
+  }
+
+  setupReveal() {
+    const root = this.rootRef.current;
+    if (!root) return;
+    const els = root.querySelectorAll('[data-reveal]');
+    this.io = new IntersectionObserver((entries) => {
+      entries.forEach((e) => {
+        if (e.isIntersecting) {
+          e.target.classList.add('in');
+          this.io.unobserve(e.target);
+        }
+      });
+    }, { threshold: 0.12, rootMargin: '0px 0px -8% 0px' });
+    els.forEach((el) => this.io.observe(el));
+  }
+
+  setupPriceCountup() {
+    const node = this.investRef.current;
+    if (!node) return;
+    this.priceIo = new IntersectionObserver((entries) => {
+      entries.forEach((e) => {
+        if (e.isIntersecting && !this.priceDone) {
+          this.priceDone = true;
+          this.animatePrice(this.priceTarget, 1300);
+          this.priceIo.disconnect();
+        }
+      });
+    }, { threshold: 0.3 });
+    this.priceIo.observe(node);
+  }
+
+  animatePrice(target, duration) {
+    const el = this.priceRef.current;
+    if (!el) return;
+    const start = performance.now();
+    const tick = (now) => {
+      const t = Math.min(1, (now - start) / duration);
+      const eased = 1 - Math.pow(1 - t, 3);
+      el.textContent = Math.round(target * eased).toLocaleString('pt-BR');
+      if (t < 1) requestAnimationFrame(tick);
+    };
+    requestAnimationFrame(tick);
+  }
+
+  setupParticles() {
+    const canvas = this.canvasRef.current;
+    if (!canvas) return;
+    const ctx = canvas.getContext('2d');
+    const dpr = Math.min(window.devicePixelRatio || 1, 2);
+    let W = 390, H = window.innerHeight;
+
+    const resize = () => {
+      W = canvas.clientWidth || 390;
+      H = window.innerHeight;
+      canvas.width = W * dpr;
+      canvas.height = H * dpr;
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    };
+    this.onResize = resize;
+    resize();
+    window.addEventListener('resize', resize);
+
+    const N = 46;
+    const rand = (a, b) => a + Math.random() * (b - a);
+    const particles = Array.from({ length: N }, () => ({
+      x: rand(0, W),
+      y: rand(0, H),
+      r: rand(0.5, 2.1),
+      vy: rand(0.12, 0.5),
+      sway: rand(0.15, 0.5),
+      phase: rand(0, Math.PI * 2),
+      alpha: rand(0.12, 0.5),
+    }));
+
+    const draw = (ts) => {
+      ctx.clearRect(0, 0, W, H);
+      const time = ts * 0.001;
+      for (const p of particles) {
+        p.y += p.vy;
+        const x = p.x + Math.sin(time * p.sway + p.phase) * 8;
+        if (p.y - p.r > H) { p.y = -p.r; p.x = rand(0, W); }
+        ctx.beginPath();
+        ctx.arc(x, p.y, p.r, 0, Math.PI * 2);
+        ctx.fillStyle = 'rgba(255,255,255,' + (p.alpha * 0.85) + ')';
+        ctx.fill();
+      }
+      this.raf = requestAnimationFrame(draw);
+    };
+    this.raf = requestAnimationFrame(draw);
+  }
+
+  renderVals() {
+    const incluso = [
+      { n: '01', title: 'Planejamento estratégico', body: 'Diagnóstico do perfil, definição de público, linha editorial e pilares de conteúdo. Revisado a cada 90 dias.' },
+      { n: '02', title: 'Calendário editorial', body: 'Cronograma mensal na sua mão até o dia 25 do mês anterior. Você sabe o que vai no ar antes de ir.' },
+      { n: '03', title: 'Produção de conteúdo', body: '15 a 20 publicações e 8 stories por mês. Feed, carrossel e Reels. Design e edição por nossa conta.' },
+      { n: '04', title: 'Copywriting', body: 'Legendas escritas para gerar ação, não para preencher espaço. Com chamada clara em toda publicação.' },
+      { n: '05', title: 'Publicação e agendamento', body: 'A gente publica. Você não precisa lembrar de nada.' },
+      { n: '06', title: 'Relatório mensal', body: 'Alcance, crescimento, salvamentos e o que muda no mês seguinte. Em uma página, sem enrolação.' },
+    ];
+    const diferenciais = [
+      { title: 'Um time, não um freelancer.', body: 'Estratégia, design, copy e edição na mesma casa. Nada é terceirizado no meio do caminho.' },
+      { title: 'A gente vem do branding.', body: 'O feed sai com a cara da sua marca, não com a cara de um template. Identidade é o nosso ponto de partida, não um detalhe.' },
+      { title: 'Aprovação antes da produção.', body: 'Você vê o cronograma, aprova, e só então a gente produz. Nada vai ao ar sem o seu ok.' },
+      { title: 'Prazo com data, não com promessa.', body: 'Cronograma até o dia 25. Conteúdo entregue com antecedência. Todo mês.' },
+      { title: 'Canal direto.', body: 'WhatsApp com resposta em até 24h úteis. Sem ticket, sem fila, sem atendimento em camadas.' },
+    ];
+    const semanas = [
+      { label: 'Etapa 1 · Imersão', body: 'Reunião de briefing, acesso aos perfis e leitura da concorrência.' },
+      { label: 'Etapa 2 · Estratégia', body: 'Linha editorial, pilares de conteúdo e cronograma do primeiro mês.' },
+      { label: 'Etapa 3 · Produção', body: 'Conteúdo criado, revisado e enviado para a sua aprovação.' },
+      { label: 'Etapa 4 · No ar', body: 'Publicação, acompanhamento diário e primeiros ajustes de rota.' },
+    ];
+    const cover = 'width: 100%; height: 100%; object-fit: cover; display: block;';
+    const marcas = [
+      { src: 'assets/cliente-potter.jpg', name: 'Potter do iPhone', imgStyle: cover },
+      { src: 'assets/cliente-tech.png', name: 'Tech Phone', imgStyle: cover },
+      { src: 'assets/cliente-boteco.jpg', name: 'Boteco das Marias', imgStyle: cover },
+      { src: 'assets/cliente-hub.png', name: 'iPhone Hub', imgStyle: 'max-width: 58%; max-height: 46%; object-fit: contain; display: block;' },
+    ];
+    const condicoes = [
+      'Contrato mínimo de 6 meses',
+      'Sem taxa de setup',
+      'Reajuste apenas na renovação anual',
+      'Pagamento via Pix ou boleto, todo dia de fechamento de contrato',
+    ];
+    const naoIncluso = [
+      'Verba de mídia paga (o investimento em anúncios é separado e vai direto para a plataforma).',
+      'Gestão de tráfego pago, com orçamento à parte.',
+      'Criação de identidade visual e desenvolvimento de site.',
+    ];
+
+    const ctaWrapStyle = [
+      'position: fixed', 'left: 0', 'right: 0', 'bottom: 0',
+      'display: flex', 'justify-content: center', 'z-index: 50', 'pointer-events: none',
+      'transition: opacity 0.35s ease, transform 0.35s ease',
+      'opacity: 0', 'transform: translateY(120%)',
+    ].join('; ');
+
+    const clientName = this.props.clientName ?? 'Escola Hélio Martinho';
+    const priceDisplay = this.props.price ?? '2.297';
+
+    return { clientName, incluso, diferenciais, semanas, marcas, condicoes, naoIncluso, investRef: this.investRef, rootRef: this.rootRef, canvasRef: this.canvasRef, ctaRef: this.ctaRef, priceRef: this.priceRef, ctaWrapStyle, priceDisplay };
+  }
+}
+</script>
+</body>
+</html>
